@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# NOTE: .env is intentionally committed — it is the port-inference signal
+# (PORT=8090). Do not add .env to this ignore list.
